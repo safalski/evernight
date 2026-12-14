@@ -101,6 +101,11 @@ set_target_properties(appEvernight PROPERTIES
     QT_ANDROID_PACKAGE_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/android"
 )
 
+set_target_properties(appEvernight PROPERTIES
+    QT_ANDROID_VERSION_NAME "1.0.0"
+    QT_ANDROID_VERSION_CODE 1
+)
+
 set(DISCORD_SDK ${CMAKE_CURRENT_SOURCE_DIR}/third_party/discord_social_sdk)
 if(ANDROID)
     add_library(discord_sdk SHARED IMPORTED)

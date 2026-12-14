@@ -18,3 +18,6 @@ android/libs/
 evernight-live.sh
 build-rel/
 evernight/
+*.jks
+*.keystore
+dist/
